@@ -1,0 +1,19 @@
+7. 4-bit PA
+8. BCD adder
+9. 2x1 , 4x1 , 8x1 MUX directly and using AOI gates
+10. 1x2, 1x4 , 1x8 deMUX directly and using AOI gates
+11. 2x4 , 3x8 decoder
+12. 4x2 , 8x3 encoder using OR gates
+13. 1-bit comparator using AOI gates
+14. 4-bit directly
+15. 4-bit Binary to GRAY code converter
+16. 4-bit GRAY to Binary code converter
+17. BCD to 7-segment converter
+18. 3-bit odd & even parity generator
+19. 4-bit odd & even parity checker
+20. verify characteristic table of SR,T,JK,D-FF
+21. Draw waveform for T-FF
+22. Draw waveform for JK-ff
+23. Draw waveform for D-ff
+24. Implement T using JK
+25. Implement D using JK
